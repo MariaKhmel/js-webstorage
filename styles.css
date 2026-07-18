@@ -1,0 +1,22 @@
+.feedback-form{
+display: flex;
+flex-direction: column;
+max-width: 480px;
+padding: 12px;
+border: 1px solid rgba(0,0, 0, 0.12);
+border-radius: 4px;
+}
+
+button{
+    padding: 8px 12px;
+    cursor: pointer;
+
+}
+
+button:hover, button:focus{
+    background-color: lightgray;
+}
+
+textarea{
+    resize: none;
+}
